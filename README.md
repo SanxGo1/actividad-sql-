@@ -1,6 +1,6 @@
 # Normalización Base de Datos Universidad
 
-Este proyecto parte de una sola tabla llamada `Universidad` que tenía todo mezclado y la lleva paso a paso hasta la forma normal de Boyce-Codd. Se usó MySQL 8 y MySQL Workbench.
+Este proyecto parte de una sola tabla llamada `Universidad` que tenía todo mezclado y la lleva paso a paso las formas de normalizacion 
 
 ## Archivos
 
@@ -58,10 +58,3 @@ Curso(CursoID, NombreCurso, ProfesorID)
 Inscripcion(EstudianteID, CursoID)
 ```
 
-## Cómo usarlo
-
-```bash
-mysql -u root -p < universidad.sql
-```
-
-La base final se llama `universidad`. Para abrir el modelo gráfico basta con abrir `universidad.mwb` en MySQL Workbench.
