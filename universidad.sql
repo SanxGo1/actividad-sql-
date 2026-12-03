@@ -1,5 +1,5 @@
 DROP DATABASE IF EXISTS universidad_original;
-CREATE DATABASE universidad_original CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE universidad_original;
 USE universidad_original;
 
 CREATE TABLE Universidad (
@@ -14,7 +14,7 @@ CREATE TABLE Universidad (
 
 
 DROP DATABASE IF EXISTS universidad_1fn;
-CREATE DATABASE universidad_1fn CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE universidad_1fn;
 USE universidad_1fn;
 
 CREATE TABLE Universidad (
@@ -32,7 +32,7 @@ CREATE TABLE Universidad (
 
 
 DROP DATABASE IF EXISTS universidad_2fn;
-CREATE DATABASE universidad_2fn CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE universidad_2fn;
 USE universidad_2fn;
 
 CREATE TABLE Estudiante (
@@ -66,7 +66,7 @@ CREATE TABLE Inscripcion (
 
 
 DROP DATABASE IF EXISTS universidad_3fn;
-CREATE DATABASE universidad_3fn CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE universidad_3fn;
 USE universidad_3fn;
 
 CREATE TABLE Estudiante (
@@ -108,7 +108,7 @@ CREATE TABLE Inscripcion (
 
 
 DROP DATABASE IF EXISTS universidad;
-CREATE DATABASE universidad CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE universidad;
 USE universidad;
 
 CREATE TABLE Estudiante (
